@@ -71,7 +71,18 @@
   window.addEventListener('hashchange', syncDemoMode);
   syncDemoMode();
 </script>
-<!-- 在这一行下方粘贴 Sobot 后台复制的完整网页组件代码。 -->
-
+</script>
+(function (w, d, e, x) {
+  w[e] = function () {
+    w.cbk = w.cbk || [];
+    w.cbk.push(arguments);
+  };
+  x = d.createElement('script');
+  x.async = true;
+  x.id = 'sobotScript';
+  x.src = 'https://hk.sobot.com/chat/frame/v7/entrance.js?sysnum=fbadeac6c6094799a2aeb84d51160b7d';
+  d.body.appendChild(x);
+})(window, document, 'zc');
+</script>  
 </body>
 </html>

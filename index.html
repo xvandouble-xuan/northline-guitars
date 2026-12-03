@@ -71,5 +71,21 @@
   window.addEventListener('hashchange', syncDemoMode);
   syncDemoMode();
 </script> 
+  <script>   
+  (function (w, d, e, x) {
+  w[e] = function () {
+    w.cbk = w.cbk || [];
+    w.cbk.push(arguments);
+  };
+  x = d.createElement('script');
+  x.async = true;
+  x.id = 'sobotScript';
+  x.src = 'https://sg.sobot.io/chat/frame/v7/entrance.js?sysnum=0664c066601449fe8035e583b559a88a';
+  d.body.appendChild(x);
+})(window, document, 'sobot');
+sobot('config', {
+  channelid: 5
+});
+</script> 
 </body>
 </html>
